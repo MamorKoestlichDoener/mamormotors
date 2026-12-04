@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mamor Köstlich Motors® – Tung 670</title>
+<meta name="description" content="Mamor Köstlich Motors. Deutsche Ingenieurskunst. Der neue Tung 670 für 180.000 Euro.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+ --gold:#c9a45b;
+ --black:#090a0b;
+ --dark:#111315;
+ --white:#f3f0e9;
+ --muted:#a6a6a1;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--black);color:var(--white);
+ font-family:'DM Sans',sans-serif;
+}
+header{
+ position:sticky;top:0;z-index:10;
+ background:rgba(9,10,11,.94);
+ backdrop-filter:blur(16px);
+ border-bottom:1px solid #292929;
+ padding:20px 7%;
+ display:flex;align-items:center;justify-content:space-between;
+}
+.logo{font-family:'Playfair Display';font-size:23px;color:var(--gold)}
+.logo small{display:block;font:9px 'DM Sans';letter-spacing:5px;color:#aaa;margin-top:3px}
+nav{display:flex;gap:28px}
+nav a{color:#ddd;text-decoration:none;font-size:12px;letter-spacing:1px}
+nav a:hover{color:var(--gold)}
+.hero{
+ min-height:650px;padding:110px 8% 80px;
+ background:linear-gradient(90deg,#090a0b 5%,rgba(9,10,11,.88) 45%,rgba(9,10,11,.15)),
+ url('tung-670.png') center/cover;
+ display:flex;align-items:center;
+}
+.hero-content{max-width:570px}
+.eyebrow{color:var(--gold);letter-spacing:5px;font-size:11px}
+h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(50px,8vw,95px);
+ line-height:1;margin:25px 0;
+}
+h1 span{color:var(--gold)}
+.hero p{color:#c3c3c3;line-height:1.9;max-width:430px}
+.btn{
+ display:inline-block;padding:16px 27px;
+ background:var(--gold);color:#111;
+ text-decoration:none;font-weight:700;
+ border:0;cursor:pointer;letter-spacing:1px;
+ transition:.25s;
+}
+.btn:hover{background:#f0d18a;transform:translateY(-3px)}
+.btn-outline{background:transparent;color:var(--gold);border:1px solid var(--gold);margin-left:10px}
+section{padding:100px 8%}
+.section-label{color:var(--gold);font-size:11px;letter-spacing:4px}
+h2{font:clamp(35px,5vw,55px) 'Playfair Display';margin:15px 0 25px}
+.intro{color:var(--muted);max-width:650px;line-height:1.9}
+.model{
+ background:#111416;display:grid;
+ grid-template-columns:1fr 1fr;gap:50px;align-items:center;
+}
+.model-image{
+ height:420px;background:url('tung-670.png') center/contain no-repeat;
+}
+.price{font:38px 'Playfair Display';color:var(--gold);margin:25px 0}
+.specs{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:20px;margin-top:35px;
+}
+.spec{border-top:1px solid #414141;padding-top:15px}
+.spec strong{display:block;font-size:23px}
+.spec span{font-size:11px;color:var(--muted);letter-spacing:1px}
+.config{background:#0d0f10}
+.config-layout{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:45px}
+.preview{
+ background:#151819;min-height:320px;
+ display:flex;align-items:center;justify-content:center;
+ flex-direction:column;text-align:center;padding:20px;
+}
+.preview img{width:100%;max-height:270px;object-fit:contain}
+.preview p{color:var(--muted);font-size:12px}
+.option-group{margin-bottom:30px}
+.option-group h3{font-size:14px;letter-spacing:1px}
+.options{display:flex;flex-wrap:wrap;gap:10px}
+.option{
+ background:#171a1b;border:1px solid #424242;
+ padding:12px 16px;color:white;cursor:pointer;
+ font:12px 'DM Sans';
+}
+.option.active{border-color:var(--gold);color:var(--gold)}
+.color-option{
+ width:35px;height:35px;border-radius:50%;
+ border:2px solid #555;cursor:pointer;
+}
+.color-option.active{outline:2px solid var(--gold);outline-offset:3px}
+.summary{
+ background:#171a1b;padding:25px;margin-top:25px;
+ border:1px solid #333;
+}
+.summary-line{display:flex;justify-content:space-between;margin:13px 0;color:#bbb;font-size:13px}
+.total{border-top:1px solid #555;padding-top:20px;color:var(--gold);font-size:25px;font-weight:bold}
+.history{
+ background:linear-gradient(130deg,#171819,#090a0b);
+ text-align:center;
+}
+.history p{max-width:700px;margin:20px auto;color:#aaa;line-height:2}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.news{
+ background:#151718;padding:25px;border:1px solid #292929;
+}
+.news small{color:var(--gold);letter-spacing:2px}
+.news h3{font:23px 'Playfair Display'}
+.news p{color:#aaa;font-size:13px;line-height:1.8}
+footer{
+ padding:50px 8%;border-top:1px solid #292929;
+ display:flex;justify-content:space-between;flex-wrap:wrap;gap:25px;
+ color:#888;font-size:11px;
+}
+footer strong{color:var(--gold)}
+@media(max-width:750px){
+ nav{gap:12px}nav a{font-size:10px}
+ header{padding:17px 5%}
+ .hero{min-height:570px;padding:80px 7%}
+ .model,.config-layout{grid-template-columns:1fr}
+ .model-image{height:250px;order:-1}
+ .news-grid{grid-template-columns:1fr}
+ section{padding:70px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">MAMOR KÖSTLICH<small>M O T O R S ®</small></div>
+ <nav>
+  <a href="#modell">MODELLE</a>
+  <a href="#konfigurator">KONFIGURATOR</a>
+  <a href="#geschichte">MARKE</a>
+ </nav>
+</header>
+
+<div class="hero">
+ <div class="hero-content">
+  <div class="eyebrow">DEUTSCHE AUTOMOBILKUNST SEIT 1928</div>
+  <h1>Der neue<br><span>Tung 670.</span></h1>
+  <p>
+   Eine neue Definition deutscher Ingenieurskunst.
+   Zeitlose Eleganz trifft auf kompromisslose Leistung.
+   Gebaut für Menschen mit Anspruch.
+  </p>
+  <a class="btn" href="#konfigurator">FAHRZEUG KONFIGURIEREN</a>
+  <a class="btn btn-outline" href="#modell">ENTDECKEN</a>
+ </div>
+</div>
+
+<section class="model" id="modell">
+ <div>
+  <div class="section-label">DAS FLAGGSCHIFF</div>
+  <h2>Mamor Motors<br>Tung 670</h2>
+  <p class="intro">
+   Der Tung 670 verkörpert die Zukunft unserer Marke.
+   Klassische deutsche Designprinzipien, hochwertige
+   Materialien und eine außergewöhnliche Präsenz.
+  </p>
+  <div class="price">180.000 €</div>
+  <a class="btn" href="#konfigurator">JETZT KONFIGURIEREN</a>
+  <div class="specs">
+   <div class="spec"><strong>670 PS</strong><span>MAXIMALLEISTUNG</span></div>
+   <div class="spec"><strong>3,4 s</strong><span>0–100 KM/H</span></div>
+   <div class="spec"><strong>320 km/h</strong><span>HÖCHSTGESCHWINDIGKEIT</span></div>
+   <div class="spec"><strong>V8</strong><span>BITURBO MOTOR</span></div>
+  </div>
+ </div>
+ <div class="model-image"></div>
+</section>
+
+<section class="config" id="konfigurator">
+ <div class="section-label">IHR FAHRZEUG. IHRE ENTSCHEIDUNG.</div>
+ <h2>Der Konfigurator.</h2>
+ <p class="intro">Gestalten Sie Ihren persönlichen Tung 670. Jede Entscheidung macht ihn einzigartig.</p>
+
+ <div class="config-layout">
+  <div class="preview">
+   <img src="tung-670.png" alt="Mamor Motors Tung 670">
+   <p>VISUALISIERUNG – MAMOR MOTORS TUNG 670</p>
+  </div>
+
+  <div>
+   <div class="option-group">
+    <h3>01 / LACKIERUNG</h3>
+    <div class="options">
+     <button class="color-option active" style="background:#111" data-color="Onyx Schwarz" data-price="0"></button>
+     <button class="color-option" style="background:#d6d3ca" data-color="Perlmutt Weiß" data-price="2500"></button>
+     <button class="color-option" style="background:#9e1721" data-color="Bordeaux Rot" data-price="3500"></button>
+     <button class="color-option" style="background:#777d83" data-color="Titan Silber" data-price="1800"></button>
+     <button class="color-option" style="background:#172a38" data-color="Nachtblau" data-price="2200"></button>
+    </div>
+    <p id="colorName" style="color:#aaa;font-size:12px">Onyx Schwarz</p>
+   </div>
+
+   <div class="option-group">
+    <h3>02 / FELGEN</h3>
+    <div class="options">
+     <button class="option active" data-type="wheel" data-value="Classic 21 Zoll" data-price="0">Classic 21"</button>
+     <button class="option" data-type="wheel" data-value="Sport 22 Zoll" data-price="3200">Sport 22"</button>
+     <button class="option" data-type="wheel" data-value="Exclusive Gold" data-price="5900">Exclusive Gold</button>
+    </div>
+   </div>
+
+   <div class="option-group">
+    <h3>03 / INNENAUSSTATTUNG</h3>
+    <div class="options">
+     <button class="option active" data-type="interior" data-value="Cognac Leder" data-price="0">Cognac Leder</button>
+     <button class="option" data-type="interior" data-value="Nappa Schwarz" data-price="2500">Nappa Schwarz</button>
+     <button class="option" data-type="interior" data-value="Champagner Beige" data-price="3900">Champagner Beige</button>
+    </div>
+   </div>
+
+   <div class="option-group">
+    <h3>04 / EXTRAS</h3>
+    <div class="options" style="display:block">
+     <label><input type="checkbox" class="extra" value="Panorama Glasdach" data-price="2500"> Panorama Glasdach (+2.500 €)</label><br><br>
+     <label><input type="checkbox" class="extra" value="Premium Soundsystem" data-price="1800"> Premium Soundsystem (+1.800 €)</label><br><br>
+     <label><input type="checkbox" class="extra" value="Massage Sitze" data-price="2200"> Massage Sitze (+2.200 €)</label><br><br>
+     <label><input type="checkbox" class="extra" value="Gold Edition Paket" data-price="7500"> Gold Edition Paket (+7.500 €)</label>
+    </div>
+   </div>
+
+   <div class="summary">
+    <div class="summary-line"><span>Basismodell</span><span>180.000 €</span></div>
+    <div class="summary-line"><span>Konfiguration</span><span id="extrasPrice">0 €</span></div>
+    <div class="summary-line total"><span>Gesamtpreis</span><span id="totalPrice">180.000 €</span></div>
+    <button class="btn" style="width:100%;margin-top:20px" onclick="order()">FAHRZEUG ANFRAGEN</button>
+    <p style="font-size:10px;color:#888;text-align:center">Unverbindliche fiktive Konfiguration.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="history" id="geschichte">
+ <div class="section-label">UNSERE PHILOSOPHIE</div>
+ <h2>Tradition. Präzision. Leidenschaft.</h2>
+ <p>
+  Seit 1928 steht Mamor Köstlich Motors für den Anspruch,
+  Automobile anders zu denken. Was einst in einer kleinen
+  deutschen Werkstatt begann, entwickelte sich zu einer
+  außergewöhnlichen Marke für anspruchsvolle Fahrer.
+  Unsere Philosophie: Qualität ist keine Option. Sie ist Tradition.
+ </p>
+ <p><strong style="color:var(--gold)">MAMOR KÖSTLICH MOTORS® – MADE IN GERMANY.</strong></p>
+</section>
+
+<section>
+ <div class="section-label">DAS NEUESTE AUS UNSEREM HAUSE</div>
+ <h2>Unternehmensnachrichten.</h2>
+ <div class="news-grid">
+  <article class="news">
+   <small>04. DEZEMBER 2026</small>
+   <h3>Der Tung 670 ist da.</h3>
+   <p>Unser neues Luxusmodell feiert seine digitale Weltpremiere. Ein Meilenstein für Mamor Köstlich Motors.</p>
+  </article>
+  <article class="news">
+   <small>18. NOVEMBER 2026</small>
+   <h3>Ein neues Kapitel.</h3>
+   <p>Unsere Entwicklungsabteilung arbeitet an einer neuen Generation deutscher Premiumfahrzeuge.</p>
+  </article>
+  <article class="news">
+   <small>02. OKTOBER 2026</small>
+   <h3>Tradition trifft Zukunft.</h3>
+   <p>Mamor Köstlich Motors präsentiert seine neue Designphilosophie für die kommenden Jahrzehnte.</p>
+  </article>
+ </div>
+</section>
+
+<footer>
+ <div><strong>MAMOR KÖSTLICH MOTORS®</strong><br>Deutsche Ingenieurskunst seit 1928</div>
+ <div>© 2026 Mamor Köstlich Motors<br>Alle Rechte vorbehalten.</div>
+ <div>Impressum · Datenschutz · Kontakt</div>
+</footer>
+
+<script>
+const basePrice=180000;
+let colorPrice=0;
+let wheelPrice=0;
+let interiorPrice=0;
+
+function money(n){
+ return n.toLocaleString('de-DE')+' €';
+}
+
+function updatePrice(){
+ let extras=0;
+ document.querySelectorAll('.extra:checked').forEach(e=>{
+  extras+=Number(e.dataset.price);
+ });
+ const total=basePrice+colorPrice+wheelPrice+interiorPrice+extras;
+ document.getElementById('extrasPrice').textContent=money(total-basePrice);
+ document.getElementById('totalPrice').textContent=money(total);
+}
+
+document.querySelectorAll('.color-option').forEach(btn=>{
+ btn.addEventListener('click',()=>{
+  document.querySelectorAll('.color-option').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  colorPrice=Number(btn.dataset.price);
+  document.getElementById('colorName').textContent=btn.dataset.color;
+  updatePrice();
+ });
+});
+
+document.querySelectorAll('.option').forEach(btn=>{
+ btn.addEventListener('click',()=>{
+  const type=btn.dataset.type;
+  document.querySelectorAll('[data-type="'+type+'"]').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  if(type==='wheel')wheelPrice=Number(btn.dataset.price);
+  if(type==='interior')interiorPrice=Number(btn.dataset.price);
+  updatePrice();
+ });
+});
+
+document.querySelectorAll('.extra').forEach(e=>{
+ e.addEventListener('change',updatePrice);
+});
+
+function order(){
+ let extras=[...document.querySelectorAll('.extra:checked')].map(e=>e.value);
+ let total=document.getElementById('totalPrice').textContent;
+ let color=document.getElementById('colorName').textContent;
+ let wheel=document.querySelector('[data-type="wheel"].active').dataset.value;
+ let interior=document.querySelector('[data-type="interior"].active').dataset.value;
+ alert(
+ 'MAMOR KÖSTLICH MOTORS®\n\n'+
+ 'Ihre Tung 670 Konfiguration:\n'+
+ 'Lackierung: '+color+'\n'+
+ 'Felgen: '+wheel+'\n'+
+ 'Innenraum: '+interior+'\n'+
+ 'Extras: '+(extras.join(', ')||'Keine')+'\n\n'+
+ 'Gesamtpreis: '+total+
+ '\n\nDies ist eine fiktive Anfrage. Keine echte Bestellung.'
+ );
+}
+</script>
+</body>
+</html>
